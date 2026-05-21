@@ -2,7 +2,7 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <!-- Nuget package versions -->
-    <MicrosoftNetVersion>9.0.16</MicrosoftNetVersion>
+    <MicrosoftNetVersion>10.0.8</MicrosoftNetVersion>
   </PropertyGroup>
   <!-- App dependencies -->
   <ItemGroup>
